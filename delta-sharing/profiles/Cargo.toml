@@ -17,5 +17,5 @@ url = { workspace = true }
 
 dashmap = { version = "6" }
 hex = { version = "0.4.3" }
-jsonwebtoken = { version = "9.3" }
+jsonwebtoken = { version = "10.3" }
 ring = { version = "0.17.8", default-features = false, features = ["std"] }
