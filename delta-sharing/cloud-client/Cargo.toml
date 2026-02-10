@@ -13,7 +13,7 @@ version.workspace = true
 thiserror = { workspace = true }
 
 async-trait = "0.1.53"
-bytes = "1.0"
+bytes = "1.11"
 chrono = { version = "0.4.34", default-features = false, features = [
     "clock",
     "serde",
